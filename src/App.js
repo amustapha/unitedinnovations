@@ -8,6 +8,7 @@ import './App.css';
 import './assets/css/responsive.css';
 import './assets/css/style.css';
 
+import { WalletProvider } from './context/WalletContext';
 import Home from "./pages/home";
 import Services from './pages/services';
 import About from './pages/about';
@@ -54,7 +55,9 @@ const router = createBrowserRouter([
 function App() {
 
   return (
-    <RouterProvider router={router} />
+    <WalletProvider>
+      <RouterProvider router={router} />
+    </WalletProvider>
   );
 }
 

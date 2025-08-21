@@ -3,6 +3,7 @@ import React, { useEffect, useState, useRef } from "react";
 import "./index.css";
 
 import AppLogo from "../../assets/images/logo.png"
+import WalletInterface from "../WalletInterface";
 
 function Header() {
     return (
@@ -46,6 +47,9 @@ function Header() {
                             <a className="nav-link" href="contact">Contact</a>
                         </li>
                     </ul>
+                    <div style={{ marginLeft: '20px', marginRight: '20px' }}>
+                        <WalletInterface />
+                    </div>
                     <form className="form-inline my-2 my-lg-0">
                         <div className="search_bt">
                             <a href="#"><i className="fa fa-search" aria-hidden="true"></i></a>
