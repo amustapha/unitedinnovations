@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { QRCodeSVG } from 'qrcode.react';
 import { useWallet } from '../../context/WalletContext';
 import './index.css';
 
@@ -337,29 +338,29 @@ const WalletInterface = ({ customTrigger }) => {
 
                 {activeTab === 'receive' && (
                   <div className="receive-section">
-                    <div className="qr-placeholder">
-                      <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                        <rect x="3" y="3" width="8" height="8" strokeWidth="2"/>
-                        <rect x="13" y="3" width="8" height="8" strokeWidth="2"/>
-                        <rect x="3" y="13" width="8" height="8" strokeWidth="2"/>
-                        <rect x="13" y="13" width="8" height="8" strokeWidth="2"/>
-                        <rect x="6" y="6" width="2" height="2" fill="currentColor"/>
-                        <rect x="16" y="6" width="2" height="2" fill="currentColor"/>
-                        <rect x="6" y="16" width="2" height="2" fill="currentColor"/>
-                        <rect x="16" y="16" width="2" height="2" fill="currentColor"/>
-                      </svg>
+                    <div className="qr-code-container">
+                      <div className="qr-code-wrapper">
+                        <QRCodeSVG 
+                          value={account}
+                          size={160}
+                          bgColor="#ffffff"
+                          fgColor="#1f2937"
+                          level="M"
+                        />
+                      </div>
+                      <p className="qr-hint">Scan with wallet app</p>
                     </div>
                     <div className="address-display">
                       <label>Your Address</label>
                       <div className="address-box">
                         <code>{account}</code>
-                        <button className="copy-full-btn" onClick={copyAddress}>
-                          {copiedAddress ? 'Copied!' : 'Copy Address'}
-                        </button>
                       </div>
+                      <button className="copy-full-btn" onClick={copyAddress}>
+                        {copiedAddress ? 'Copied!' : 'Copy Address'}
+                      </button>
                     </div>
                     <p className="receive-hint">
-                      Share this address to receive ETH
+                      Share this address or QR code to receive ETH
                     </p>
                   </div>
                 )}
