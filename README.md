@@ -68,3 +68,12 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+### Quick Task (30 mins):
+➡ Create a straightforward wallet interface using Web3.js.\
+➡ It should allow sending and receiving ETH.
+
+**The purpose of this task is to give us insight into your approach:** how you analyze challenges, prioritize tasks, and work efficiently within a limited time. It’s not about perfection. Just focus on doing as much as you can in 30 minutes.
+
+
+
